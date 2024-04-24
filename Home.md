@@ -2,26 +2,37 @@
 Objectives: -
 
 Real-time Monitoring: -
+
 To design and implement an embedded product capable of monitoring important readings of the battery power of Electric Vehicles (EV) in real-time.
+
 Critical Information Display: -
+
 To display critical battery information such as Remaining Capacity, Remaining Range in kilometers, Current, Voltage, and Power.
+
 User Interaction: -
+
 To enable users to interact with the system by adjusting the kilometer range and setting battery threshold levels for low battery capacity warnings.
+
 Graphical Visualization: -
+
 To provide users with a graphical visualization of battery information through a TFT touch screen display.
+
 Buzzer Alert: -
+
 To activate a buzzer alert when the battery capacity falls below a user-defined threshold.
 
 Hardware: -
+
 The hardware components used in this project include:
 
-Embedded microcontroller or microprocessor (e.g., Arduino, Raspberry Pi)
-TFT touch screen display
-External buttons for user input
-JK-BMS (Battery Management System) with UART communication
-Power source (e.g., battery, power adapter)
+* Embedded microcontroller or microprocessor (e.g., Arduino, Raspberry Pi)
+* TFT touch screen display
+* External buttons for user input
+* JK-BMS (Battery Management System) with UART communication
+* Power source (e.g., battery, power adapter)
 
 Methodologies: -
+
 The project was approached through the following methodologies:
 
 Hardware Integration: -
