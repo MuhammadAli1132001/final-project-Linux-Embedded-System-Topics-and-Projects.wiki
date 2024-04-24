@@ -1,6 +1,6 @@
 
-
 Objectives: -
+
 Real-time Monitoring: -
 To design and implement an embedded product capable of monitoring important readings of the battery power of Electric Vehicles (EV) in real-time.
 Critical Information Display: -
