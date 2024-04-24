@@ -93,7 +93,10 @@ Summary: -
 
 By following these methodologies, the project successfully achieved its objectives of designing and implementing an embedded product for monitoring and displaying important battery information of Electric Vehicles in real-time, with user interaction capabilities and graphical visualization features.
 
+Components links: -
+MCU:
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fdigilog.pk%2Fproducts%2Fstm8s003f3p6-stm8-minimum-development-board-in-pakistan&psig=AOvVaw1UMQfyMvtkpkrmEw8U2NhT&ust=1714027727791000&source=images&cd=vfe&opi=89978449&ved=0CBQQjhxqFwoTCMC-i4Gh2oUDFQAAAAAdAAAAABAE
 
-
-
+buck module:
+https://www.google.com/url?sa=i&url=https%3A%2F%2Felectronicshub.pk%2Fproduct%2Flm2596-dc-dc-buck-converter-step-down-module-power-supply%2F&psig=AOvVaw03e9Haw106O9eyHN5gmgaA&ust=1714027781942000&source=images&cd=vfe&opi=89978449&ved=0CBQQjhxqFwoTCIC41Jqh2oUDFQAAAAAdAAAAABAE
 
