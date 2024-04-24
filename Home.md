@@ -25,8 +25,10 @@ Hardware: -
 
 The hardware components used in this project include:
 
-* Embedded microcontroller or microprocessor (e.g., Arduino, Raspberry Pi)
-* TFT touch screen display
+* Embedded microcontroller or microprocessor (STM8S00F)
+* LCD (16X2) and TFT touch screen display
+* Zener diode, power resistor, pull up resistor
+* Buck module
 * External buttons for user input
 * JK-BMS (Battery Management System) with UART communication
 * Power source (e.g., battery, power adapter)
