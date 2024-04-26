@@ -87,7 +87,7 @@ Program the microcontroller to respond to user input from external buttons for a
 Testing and Debugging: -
 
 Test the functionality of the system, identify and resolve any issues or bugs, and optimize performance for real-world usage.
-
+![tested view](https://github.com/MuhammadAli1132001/final-project-Linux-Embedded-System-Topics-and-Projects/blob/main/Dashboard%20For%20EV%20Prototype.jpeg)
 
 Summary: -
 
