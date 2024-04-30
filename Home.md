@@ -82,7 +82,7 @@ Implement algorithms to process battery data received via UART and generate grap
 
 User Input Handling: -
 
-Program the microcontroller to respond to user input from external buttons for adjusting kilometer range and setting battery threshold levels.
+Program the microcontroller to respond to user input from external buttons for adjusting kilometer range and setting battery threshold levels for alerting low battery with buzzer tone.
 
 Testing and Debugging: -
 
