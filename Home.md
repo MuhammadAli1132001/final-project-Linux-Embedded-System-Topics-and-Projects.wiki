@@ -89,6 +89,8 @@ Testing and Debugging: -
 Test the functionality of the system, identify and resolve any issues or bugs, and optimize performance for real-world usage.
 https://github.com/MuhammadAli1132001/final-project-Linux-Embedded-System-Topics-and-Projects/blob/main/Dashboard%20For%20EV%20Prototype.jpeg
 
+Demo Video: -
+
 Summary: -
 
 By following these methodologies, the project successfully achieved its objectives of designing and implementing an embedded product for monitoring and displaying important battery information of Electric Vehicles in real-time, with user interaction capabilities and graphical visualization features.
