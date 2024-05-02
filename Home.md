@@ -90,7 +90,7 @@ Test the functionality of the system, identify and resolve any issues or bugs, a
 https://github.com/MuhammadAli1132001/final-project-Linux-Embedded-System-Topics-and-Projects/blob/main/Dashboard%20For%20EV%20Prototype.jpeg
 
 Demo Video: -
-
+https://drive.google.com/file/d/1qTmWHaMblbh3DhTrdkW0KclK_M5nuxB5/view?usp=sharing
 Summary: -
 
 By following these methodologies, the project successfully achieved its objectives of designing and implementing an embedded product for monitoring and displaying important battery information of Electric Vehicles in real-time, with user interaction capabilities and graphical visualization features.
