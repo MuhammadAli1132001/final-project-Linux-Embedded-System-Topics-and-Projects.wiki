@@ -91,6 +91,8 @@ https://github.com/MuhammadAli1132001/final-project-Linux-Embedded-System-Topics
 
 Demo Video: -
 https://drive.google.com/file/d/1qTmWHaMblbh3DhTrdkW0KclK_M5nuxB5/view?usp=sharing
+
+
 Summary: -
 
 By following these methodologies, the project successfully achieved its objectives of designing and implementing an embedded product for monitoring and displaying important battery information of Electric Vehicles in real-time, with user interaction capabilities and graphical visualization features.
